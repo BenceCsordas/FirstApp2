@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <h1>CSR</h1>
+    <p>Ezt a HTML a JS hozza létre!</p>
+    <ul></ul>
+
+    <script>
+        const pers = ["Anna", "Gyula", "Peti"]
+        const persString = pers.map(item=>`<li>${item}</li>`).join("")
+        document.querySelector("ul").innerHTML=persString
+    </script>
+</body>
+</html>
